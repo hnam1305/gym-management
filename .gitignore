@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+client/node_modules/
+client/front-end/node_modules/
+server/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+*.env
+*.env.local
+*.env.production
+*.env.development
+
+# Build output
+dist/
+build/
+client/front-end/dist/
+client/front-end/build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor stuff
+.vscode/
+.idea/
+
+# Local config
+*.local
